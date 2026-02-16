@@ -1,0 +1,10 @@
+/**
+ * KodNest Design System — Motion
+ * 150–200ms, ease-in-out. No bounce, no parallax.
+ */
+
+:root {
+  --transition-duration: 180ms;
+  --transition-ease: ease-in-out;
+  --transition: var(--transition-duration) var(--transition-ease);
+}

@@ -1,0 +1,27 @@
+/**
+ * KodNest Design System — Typography tokens
+ * Headings: serif, large, generous spacing.
+ * Body: sans-serif, 16–18px, line-height 1.6–1.8, max-width 720px.
+ */
+
+:root {
+  /* Font families */
+  --font-heading: "Libre Baskerville", Georgia, serif;
+  --font-body: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Heading scale — serif, confident */
+  --text-heading-xl: 2.25rem;   /* 36px — large serif */
+  --text-heading-lg: 1.75rem;  /* 28px */
+  --text-heading-md: 1.375rem; /* 22px */
+
+  /* Body — 16–18px only */
+  --text-body: 1rem;     /* 16px */
+  --text-body-lg: 1.125rem; /* 18px */
+
+  /* Line height */
+  --leading-body: 1.65;
+  --leading-heading: 1.35;
+
+  /* Max width for text blocks */
+  --measure: 720px;
+}

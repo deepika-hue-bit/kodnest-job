@@ -1,0 +1,29 @@
+/**
+ * KodNest Design System — Color tokens
+ * Maximum 4 colors. Success and warning are muted derivatives.
+ */
+
+:root {
+  /* Background */
+  --color-background: #F7F6F3;
+
+  /* Primary text */
+  --color-text-primary: #111111;
+
+  /* Accent (actions, primary buttons) */
+  --color-accent: #8B0000;
+
+  /* Utility: borders, system states, muted text */
+  --color-utility: #6B6B6B;
+  --color-utility-border: #D4D2CF;
+  --color-utility-muted: #8A8885;
+
+  /* Derived: success (muted) */
+  --color-success: #4A5D4A;
+
+  /* Derived: warning (muted) */
+  --color-warning: #6B5D4A;
+
+  /* Error state: calm, not dramatic — use utility + instructional tone */
+  --color-error-muted: #5D4A4A;
+}

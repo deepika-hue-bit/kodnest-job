@@ -1,0 +1,58 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.input {
+  width: 100%;
+  padding: var(--space-1) var(--space-2);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+  border: var(--border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition), outline var(--transition);
+}
+
+.input::placeholder {
+  color: var(--color-utility-muted);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-utility-muted);
+  box-shadow: 0 0 0 1px var(--color-utility-muted);
+}
+
+.input:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Textarea uses same tokens */
+.textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.hint {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  color: var(--color-utility-muted);
+}
+
+.errorText {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  color: var(--color-error-muted);
+}

@@ -1,0 +1,22 @@
+.header {
+  padding: var(--space-4) var(--space-3) var(--space-3);
+  flex-shrink: 0;
+}
+
+.headline {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading-xl);
+  line-height: var(--leading-heading);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-1) 0;
+  letter-spacing: 0.02em;
+}
+
+.subtext {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+  color: var(--color-utility-muted);
+  margin: 0;
+}

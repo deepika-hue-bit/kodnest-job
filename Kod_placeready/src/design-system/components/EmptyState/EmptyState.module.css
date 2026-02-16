@@ -1,0 +1,22 @@
+.wrapper {
+  padding: var(--space-4);
+  text-align: center;
+  border: var(--border);
+  border-radius: var(--radius);
+  background-color: var(--color-background);
+}
+
+.message {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-2) 0;
+  max-width: var(--measure);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.action {
+  margin-top: var(--space-2);
+}

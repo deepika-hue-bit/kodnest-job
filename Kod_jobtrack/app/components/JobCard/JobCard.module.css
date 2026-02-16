@@ -1,0 +1,192 @@
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  background: var(--color-bg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 500;
+}
+
+.badges {
+  display: flex;
+  gap: var(--space-1);
+  flex-shrink: 0;
+}
+
+.matchBadge {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius);
+  border: 1px solid;
+}
+
+.scoreHigh {
+  border-color: #5a6b52;
+  color: #5a6b52;
+}
+
+.scoreMid {
+  border-color: #8a7a4a;
+  color: #8a7a4a;
+}
+
+.scoreNeutral {
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+.scoreLow {
+  border-color: var(--color-border);
+  color: var(--color-text);
+  opacity: 0.6;
+}
+
+.source {
+  font-size: var(--text-xs);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  flex-shrink: 0;
+}
+
+.company {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-sm);
+  opacity: 0.9;
+}
+
+.meta {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-sm);
+  opacity: 0.8;
+}
+
+.experience {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-sm);
+}
+
+.salary {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.posted {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-xs);
+  opacity: 0.7;
+}
+
+.statusGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-top: var(--space-2);
+}
+
+.statusBtn {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: 1px solid;
+  cursor: pointer;
+  background: transparent;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.statusInactive {
+  border-color: var(--color-border);
+  color: var(--color-text);
+  opacity: 0.7;
+}
+
+.statusInactive:hover {
+  opacity: 1;
+}
+
+.statusNeutral {
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+.statusApplied {
+  border-color: #2c5282;
+  color: #2c5282;
+}
+
+.statusRejected {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.statusSelected {
+  border-color: #5a6b52;
+  color: #5a6b52;
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.btnView,
+.btnSave,
+.btnApply {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+  text-decoration: none;
+  border: 1px solid transparent;
+}
+
+.btnView {
+  background: var(--color-accent);
+  color: #fff;
+  border-color: var(--color-accent);
+}
+
+.btnView:hover {
+  background: #6d0000;
+  border-color: #6d0000;
+}
+
+.btnSave {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btnSave:hover {
+  border-color: var(--color-text);
+}
+
+.btnApply {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btnApply:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}

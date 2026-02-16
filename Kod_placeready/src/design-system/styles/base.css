@@ -1,0 +1,81 @@
+/**
+ * KodNest Design System — Base styles
+ * Typography scale and global layout defaults.
+ */
+
+/* Typography scale */
+.ds-heading-xl {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading-xl);
+  line-height: var(--leading-heading);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  letter-spacing: 0.02em;
+}
+
+.ds-heading-lg {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading-lg);
+  line-height: var(--leading-heading);
+  font-weight: 400;
+  color: var(--color-text-primary);
+}
+
+.ds-heading-md {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading-md);
+  line-height: var(--leading-heading);
+  font-weight: 400;
+  color: var(--color-text-primary);
+}
+
+.ds-body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+}
+
+.ds-body-lg {
+  font-family: var(--font-body);
+  font-size: var(--text-body-lg);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+}
+
+.ds-body-muted {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-utility-muted);
+}
+
+/* Text block constraint */
+.ds-measure {
+  max-width: var(--measure);
+}
+
+/* Spacing scale utilities — strict scale only */
+.ds-gap-1 { gap: var(--space-1); }
+.ds-gap-2 { gap: var(--space-2); }
+.ds-gap-3 { gap: var(--space-3); }
+.ds-gap-4 { gap: var(--space-4); }
+.ds-gap-5 { gap: var(--space-5); }
+
+.ds-p-1 { padding: var(--space-1); }
+.ds-p-2 { padding: var(--space-2); }
+.ds-p-3 { padding: var(--space-3); }
+.ds-p-4 { padding: var(--space-4); }
+.ds-p-5 { padding: var(--space-5); }
+
+.ds-mt-1 { margin-top: var(--space-1); }
+.ds-mt-2 { margin-top: var(--space-2); }
+.ds-mt-3 { margin-top: var(--space-3); }
+.ds-mt-4 { margin-top: var(--space-4); }
+.ds-mt-5 { margin-top: var(--space-5); }
+
+.ds-mb-1 { margin-bottom: var(--space-1); }
+.ds-mb-2 { margin-bottom: var(--space-2); }
+.ds-mb-3 { margin-bottom: var(--space-3); }
+.ds-mb-4 { margin-bottom: var(--space-4); }
+.ds-mb-5 { margin-bottom: var(--space-5); }

@@ -1,0 +1,30 @@
+.layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  gap: var(--space-3);
+}
+
+.primary {
+  flex: 0 0 70%;
+  min-width: 0;
+  overflow: auto;
+}
+
+.secondary {
+  flex: 0 0 calc(30% - var(--space-3));
+  min-width: 0;
+  overflow: auto;
+}
+
+.inner {
+  padding: 0 var(--space-3) var(--space-4);
+}
+
+.primary .inner {
+  padding-right: var(--space-2);
+}
+
+.secondary .inner {
+  padding-left: var(--space-2);
+}

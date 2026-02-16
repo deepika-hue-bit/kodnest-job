@@ -1,0 +1,8 @@
+/**
+ * KodNest Design System — Border radius
+ * Same radius used everywhere.
+ */
+
+:root {
+  --radius: 6px;
+}

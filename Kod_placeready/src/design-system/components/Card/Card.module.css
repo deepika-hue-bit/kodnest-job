@@ -1,0 +1,36 @@
+.card {
+  background-color: var(--color-background);
+  border: var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-2);
+  transition: border-color var(--transition);
+}
+
+.cardCompact {
+  padding: var(--space-1) var(--space-2);
+}
+
+.cardSpacious {
+  padding: var(--space-3);
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading-md);
+  line-height: var(--leading-heading);
+  font-weight: 400;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.cardBody {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.cardBody + .cardBody {
+  margin-top: var(--space-2);
+}

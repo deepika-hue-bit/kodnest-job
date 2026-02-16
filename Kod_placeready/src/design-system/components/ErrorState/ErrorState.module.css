@@ -1,0 +1,30 @@
+.wrapper {
+  padding: var(--space-3);
+  border: var(--border);
+  border-radius: var(--radius);
+  background-color: var(--color-background);
+}
+
+.title {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-1) 0;
+}
+
+.whatHappened {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-2) 0;
+}
+
+.howToFix {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-utility-muted);
+  margin: 0;
+}

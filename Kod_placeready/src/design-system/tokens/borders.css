@@ -1,0 +1,10 @@
+/**
+ * KodNest Design System — Borders
+ * Consistent weight. No heavy shadows.
+ */
+
+:root {
+  --border-width: 1px;
+  --border-color: var(--color-utility-border);
+  --border: var(--border-width) solid var(--border-color);
+}
